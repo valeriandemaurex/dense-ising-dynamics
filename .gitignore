@@ -1,0 +1,32 @@
+# Local environments
+.venv/
+venv/
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.uv-cache/
+
+# Build and test artifacts
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local project instructions
+/AGENTS.md
+
+# Private notes and generated research outputs
+notes/
+results/
+cluster-local/
+cluster-runs/
+literature/
+/paper/
+
+# OS/editor files
+.DS_Store
